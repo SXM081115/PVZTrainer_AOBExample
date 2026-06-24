@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>net8.0-windows</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <UseWPF>true</UseWPF>
+        <RuntimeIdentifier>win-x86</RuntimeIdentifier>
+    </PropertyGroup>
+
+    <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+      <Prefer32bit>true</Prefer32bit>
+    </PropertyGroup>
+
+    <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+      <Prefer32bit>true</Prefer32bit>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Reference Include="Memory">
+        <HintPath>..\Memory.dll</HintPath>
+      </Reference>
+      <Reference Include="MemoryAOB">
+        <HintPath>..\..\..\..\Desktop\C#\TrainerOfficial\MemoryAOB\bin\Release\net8.0\win-x86\MemoryAOB.dll</HintPath>
+      </Reference>
+    </ItemGroup>
+
+</Project>

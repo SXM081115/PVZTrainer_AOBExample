@@ -1,0 +1,48 @@
+<local:TemplateWindow x:Class="PVZTrainer_AOBExample.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PVZTrainer_AOBExample"
+        mc:Ignorable="d"
+        Title="PVZ AOB修改器"
+        Height="450" Width="800">
+    <Grid>
+        <ScrollViewer VerticalScrollBarVisibility="Auto"
+                      HorizontalScrollBarVisibility="Disabled">
+            <StackPanel Margin="12">
+
+                <!-- ============================================ -->
+                <!--  功能组1                                      -->
+                <!-- ============================================ -->
+                <GroupBox Header="功能组1"
+                          Padding="12,8">
+                    <StackPanel>
+                        <CheckBox x:Name="NoCDCheckBox"
+                                  Content="无冷却"
+                                  Click="NoCDCheckBox_Changed"
+                                  Margin="4,4,4,4" />
+                        <CheckBox x:Name="TreeGrowProCheckBox"
+                                  Content="智慧树超级生长"
+                                  Click="TreeGrowProCheckBox_Changed"
+                                  Margin="4,4,4,4" />
+                    </StackPanel>
+                </GroupBox>
+
+                <!-- ============================================ -->
+                <!--  功能组2                                      -->
+                <!-- ============================================ -->
+                <!--
+                <GroupBox Header="功能组2"
+                          Padding="12,8">
+                    <StackPanel>
+                        <CheckBox Content="功能"
+                                  Margin="4,4,4,4" />
+                    </StackPanel>
+                </GroupBox>
+                -->
+
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</local:TemplateWindow>
